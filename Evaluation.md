@@ -1,5 +1,7 @@
 # Classification, performance and automatic report evaluation
 
+# Multi-class Classification Evaluation
+
 The official metric for evaluating the multi-class classification is the multi-class generalization of the Matthews correlation coefficient (_MCC_). This generalization called the _R_K_ statistic (for _K_ different classes) and defined in terms of a _KxK_ confusion matrix _C_.
 
 ![](mcc-multiclass.png)
