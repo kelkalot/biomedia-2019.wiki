@@ -53,11 +53,9 @@ Participation in this task involves the following steps:
 The *exact* run submission dead line is: Monday, October 1, anywhere-on-earth, i.e., *Monday, October 1, 2018 at 23:59 Baker Island time* (UTC-12, http://www.timeanddate.com/worldclock/usa/baker-island).
 
 # Task organizers
-* [Konstantin Pogorelov](https://www.simula.no/people/konstantinvpogorelov), Simula Research Laboratory, University of Oslo, Norway (contact person, konstantin at simula.no)
-* [Michael Riegler](https://www.simula.no/people/michael), Oslo Metropolitan University, University of Oslo, Norway (michael at simula.no)
 * [Pål Halvorsen](https://www.simula.no/people/paalh), Oslo Metropolitan University, University of Oslo, Norway (paalh at simula.no)
+* [Michael Riegler](https://www.simula.no/people/michael), Oslo Metropolitan University, University of Oslo, Norway (michael at simula.no)
 * Thomas de Lange, Institute of Clinical Medicine, University of Oslo, Norway
 * Kristin Ranheim Randel, Cancer Registry of Norway, Norway
 * Duc-Tien Dang-Nguyen, Dublin City University, Ireland
 * Mathias Lux, University of Klagenfurt, Austria
-* Olga Ostroukhova, Research Institute of Multiprocessor Computation Systems n.a. A.V. Kalyaev, Russia
