@@ -9,8 +9,6 @@ The required runs of each of the subtasks are the following:
 * Efficient detection - required run, id: `speed`. The classification has to be achieved as fast as possible in terms of data processing speed with the use of the visual information and any computation speed-up techniques. The goal is to find a balance between the algorithm's performance in terms of detection accuracy and the performance in terms of data processing speed, while keeping in mind that the problem area requires real-time processing and has lack of data.
 There is no any constrains on hardware and software resources participants can use for this run, but we kindly asking the participants to stay within the boundaries of conventional hardware widely available on the market (please avoid GPU-enabled mining farms and powerful supercomputers).
 
-Participants are asked to participate in at leas one subtask. 
-
 # Optional Runs
 
 The optional runs of each of the subtasks are the following:
@@ -24,7 +22,7 @@ The optional runs of each of the subtasks are the following:
 
 Runs should be submitted in separated files with the following names, depending on the subtask:
 
-     me18med_GroupName_RunName_RunId_TrainingSamplesUsed.txt
+     gc19bio_GroupName_RunName_RunId_TrainingSamplesUsed.txt
 
 **GroupName:** the name of the participating group, maximum 12 symbols (example: `colonwizards`)
 
