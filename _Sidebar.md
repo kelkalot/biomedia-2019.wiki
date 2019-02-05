@@ -15,4 +15,5 @@
     * [Submission format](Run-Submission#submission-format)
 * [Evaluation](Evaluation)
   * [Multi-class Classification Evaluation](Evaluation#multi-class-classification)
+  * [Automatic Reporting Evaluation](Evaluation#automatic-reporting)
 * [Working notes and overview paper](working-notes-and-overview-paper)
