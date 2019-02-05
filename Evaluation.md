@@ -33,3 +33,5 @@ We define object types importance as following (for all the classes provided, fr
 * blurry-nothing
 
 However, if your classifier can provide output for several classes per one image, you can add several output lines per one image in the runs submission files. First, we will evaluate all the participants using single-label rule (your first detection will be used as your classifier output). Next, we will separately evaluate only participants provided multi-label classification output.
+
+# Automatic Reporting Evaluation
