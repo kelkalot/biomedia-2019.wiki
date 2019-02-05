@@ -2,19 +2,7 @@
 
 ***(recent messages from the task organizers will appear here)***
 
-***December 8: Test set with annotations is released (see this [paragraph](https://github.com/multimediaeval/2018-Multimedia-for-Medicine-Medico-Task/wiki/Data-Release#test-dataset-with-annotations-released) ).***
-
-***October 1: The Run submission due deadline is extended to the 10th of October (see this [paragraph](https://github.com/multimediaeval/2018-Multimedia-for-Medicine-Medico-Task/wiki#task-schedule) ).***
-
-***September 13: Important note to the evaluation  procedure added (see this [paragraph](https://github.com/multimediaeval/2018-Multimedia-for-Medicine-Medico-Task/wiki/Evaluation#multi-class-classification) ).***
-
-***August 20: Test set is released (see this [paragraph](https://github.com/multimediaeval/2018-Multimedia-for-Medicine-Medico-Task/wiki/Data-Release#test-dataset-released) ).***
-
-***July 25: The Word and LaTex templates for the "working notes" participants' papers are now available (see this [paragraph](https://github.com/multimediaeval/2018-Multimedia-for-Medicine-Medico-Task/wiki/working-notes-and-overview-paper) ).***
-
-***July 25: The task overview paper draft is now available (see this [paragraph](https://github.com/multimediaeval/2018-Multimedia-for-Medicine-Medico-Task/wiki/working-notes-and-overview-paper) ).***
-
-***July 11: Development set is released (see this [paragraph](https://github.com/multimediaeval/2018-Multimedia-for-Medicine-Medico-Task/wiki/Data-Release#development-dataset-released) ).***
+***February 5th: Wiki for the 2019 ACM Grand Challenge on Medical Multimedia.***
 
 **Participation in this task involves the following steps:**
 
@@ -40,17 +28,13 @@ Participation in this task involves the following steps:
 
 | | | 
 | :---  | :---  |
-| July 11, 2018 | Development data release |
-| August 15, 2018 | Test data release |
-| October 10, 2018 | Run submission due (extended deadline) | 
-| October 12, 2018 | Results returned to the participants (shifted) | 
-| October 15, 2018 | Working notes paper submission deadline | 
-| October 20, 2018 | Working notes review returned to the participants | 
-| October 25, 2018 | Camera ready working notes paper due | 
-| October 29-31, 2018 | MediaEval Workshop at EURECOM, Sophia Antipolis, France |
+| February 14, 2019 | Development data release |
+| July 15, 2019 | Test data release |
+| July 10, 2019 | Submission due | 
+| August 12, 2019 | Results returned to the participants (shifted) | 
 | | | 
 
-The *exact* run submission dead line is: Monday, October 1, anywhere-on-earth, i.e., *Monday, October 1, 2018 at 23:59 Baker Island time* (UTC-12, http://www.timeanddate.com/worldclock/usa/baker-island).
+The *exact* run submission dead line is: Monday, July XXXX, anywhere-on-earth, i.e., *Monday, October 1, 2018 at 23:59 Baker Island time* (UTC-12, http://www.timeanddate.com/worldclock/usa/baker-island).
 
 # Task organizers
 * [Pål Halvorsen](https://www.simula.no/people/paalh), Oslo Metropolitan University, University of Oslo, Norway (paalh at simula.no)
