@@ -1,6 +1,6 @@
 # Dataset Description
 
-The dataset consists of more than 10,000 images, annotated and verified by medical doctors (experienced endoscopists), including 16 classes showing anatomical landmarks, phatological findings or endoscopic procedures in the GI tract, i.e., with a different number of images in each class. The anatomical landmarks are Z-line, pylorus and cecum, while the pathological finding includes esophagitis, polyps and ulcerative colitis. In addition, we provide two set of images related to removal of polyps, the "dyed and lifted polyp" and the "dyed resection margins". The dataset includes parts of two previously published datasets named [**Kvasir: A Multi-Class Image Dataset for Computer Aided Gastrointestinal Disease Detection**](http://datasets.simula.no/kvasir/) and [**Nerthus: A Bowel Preparation Quality Video Dataset**](http://datasets.simula.no/nerthus/). 
+The dataset consists of more than 10,000 images, annotated and verified by medical doctors (experienced endoscopists), including 16 classes showing anatomical landmarks, phatological findings or endoscopic procedures in the GI tract, i.e., with a different number of images in each class. The anatomical landmarks are Z-line, pylorus and cecum, while the pathological finding includes esophagitis, polyps and ulcerative colitis. In addition, we provide two set of images related to removal of polyps, the "dyed and lifted polyp" and the "dyed resection margins". The dataset includes parts of two previously published datasets named [**Kvasir: A Multi-Class Image Dataset for Computer Aided Gastrointestinal Disease Detection**](http://datasets.simula.no/kvasir/) and [**Nerthus: A Bowel Preparation Quality Video Dataset**](http://datasets.simula.no/nerthus/). In addition to this we will also provide several videos for the task of creating automatic reports. Videos will contain the same classes as the image dataset.  
 
 Classes used in the dataset are:
 
@@ -25,7 +25,7 @@ The images of the dataset come from different equipment installed in different N
 
 Some of the included classes of images have a green sub-picture in the image illustrating the position and configuration of the endoscope inside the colon, by use of an electromagnetic imaging system (ScopeGuide, Olympus Europe) that may support the interpretation of the image.
 
-The whole dataset is split onto two equally sized development and test datasets. Pre-extracted features for all data (visual) will also be provided. The ground truth for the data is collected from the medical experts annotations.
+The whole dataset is split onto two equally sized development and test datasets. Pre-extracted features for all data (visual) will also be provided. The ground truth for the data is collected from the medical experts annotations. 
 
 # Dataset Details
 
