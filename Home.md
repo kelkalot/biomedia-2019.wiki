@@ -28,18 +28,11 @@ Participation in this task involves the following steps:
 
 | | | 
 | :---  | :---  |
-| February 14, 2019 | Development data release |
-| July 15, 2019 | Test data release |
-| July 10, 2019 | Submission due | 
-| August 12, 2019 | Results returned to the participants (shifted) | 
+| Mai 1, 2019 | Test data release | 
+| June 20, 2019 | Deadline for result submission | 
+| July 1, 2019 | Results returned to participants |
+| July 8, 2019 | Paper submission deadline |
+| August 5, 2019 | Acceptance notification | 
 | | | 
 
-The *exact* run submission dead line is: Monday, July XXXX, anywhere-on-earth, i.e., *Monday, October 1, 2018 at 23:59 Baker Island time* (UTC-12, http://www.timeanddate.com/worldclock/usa/baker-island).
-
-# Task organizers
-* [Pål Halvorsen](https://www.simula.no/people/paalh), Oslo Metropolitan University, University of Oslo, Norway (paalh at simula.no)
-* [Michael Riegler](https://www.simula.no/people/michael), Oslo Metropolitan University, University of Oslo, Norway (michael at simula.no)
-* Thomas de Lange, Institute of Clinical Medicine, University of Oslo, Norway
-* Kristin Ranheim Randel, Cancer Registry of Norway, Norway
-* Duc-Tien Dang-Nguyen, Dublin City University, Ireland
-* Mathias Lux, University of Klagenfurt, Austria
+The *exact* submission dead line is: * July 8, 2019 at 23:59 Baker Island time* (UTC-12, http://www.timeanddate.com/worldclock/usa/baker-island).
