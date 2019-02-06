@@ -50,6 +50,6 @@ The following files are provided in the test dataset:
 * [Test dataset](https://drive.google.com/open?id=1RbrnPLxX0tbDmIDOUHNaxlFKxNF1CPYr) archive contains raw images stored in one folder.
 * [Test dataset features](https://drive.google.com/open?id=1Wmv0uWnnYwe-d4lQRAzF7OD86BwCo0MO) archive contains the extracted visual feature descriptors for all the images from the test dataset.
 
-# Video Dataset (released)
+# Video Dataset
 Information about the video dataset for the automatic reporting will be provided here!
 * [Video dataset](https://drive.google.com/open?id=1iLNmDdT3w03_6Gcdp41MYsPHhf-lZi_I) 
