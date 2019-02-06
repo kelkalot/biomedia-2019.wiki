@@ -7,7 +7,7 @@
 * [Data Release](Data-Release)
   * [Development Dataset](Data-Release#development-dataset-released)
   * [Test Dataset](Data-Release#test-dataset-released)
-  * [Test Dataset with Annotations](Data-Release#test-dataset-with-annotations-released)
+  * [Video Dataset](Data-Release#video-dataset)
 * [Run submission](Run-Submission)
     * [Required Runs](Run-Submission#required-runs)
     * [Optional Runs](Run-Submission#optional-runs)
