@@ -1,41 +1,35 @@
-Each team can submit **5 runs per subtask**. To submit the runs please zip the submission files and send the zip archive via regular e-mail to the task organizer Konstantin Pogorelov (konstantin at simula.no). 
+To submit please zip the submission files and send the zip archive via regular e-mail to the task organizer Pål Halvorsen (paalh at simula.no) and Michael Riegler (Michael at simula.no. 
 
-# Required Runs
+The subtasks are the following:
 
-The required runs of each of the subtasks are the following:
+* Detection subtask - id: `detection`. The classification has to be achieved using visual information. The goal is to maximize the algorithm's performance in terms of detection accuracy. The used amount of training data will also be taken into account.
 
-* Detection subtask - required run, id: `detection`. The classification has to be achieved using visual information. The goal is to maximize the algorithm's performance in terms of detection accuracy. The used amount of training data will also be taken into account.
+* Efficient detection - id: `speed`. The classification should be achieved as fast as possible in terms of data processing speed with the use of the visual information and any computation speed-up techniques. The goal is to find a balance between the algorithm's performance in terms of detection accuracy and the performance in terms of data processing speed, while keeping in mind that the problem area requires real-time processing and has lack of data.
+There are no constrains on hardware and software resources participants can use for this submission, but we kindly asking the participants to stay within the boundaries of conventional hardware widely available on the market (please avoid GPU-enabled mining farms and powerful supercomputers).
 
-* Efficient detection - required run, id: `speed`. The classification has to be achieved as fast as possible in terms of data processing speed with the use of the visual information and any computation speed-up techniques. The goal is to find a balance between the algorithm's performance in terms of detection accuracy and the performance in terms of data processing speed, while keeping in mind that the problem area requires real-time processing and has lack of data.
-There is no any constrains on hardware and software resources participants can use for this run, but we kindly asking the participants to stay within the boundaries of conventional hardware widely available on the market (please avoid GPU-enabled mining farms and powerful supercomputers).
+* Efficient detection (the same hardware for all the participants) - id: `hardware`. The classification is to be achieved as fast as possible in terms of data processing speed with the use of the visual information and any computation speed-up techniques. The code and the compilation instructions should be provided to the task organizers instead of the classification results. All submitted solutions will be tested on the same hardware: `[TBA]`.
 
-# Optional Runs
-
-The optional runs of each of the subtasks are the following:
-
-* Efficient detection (the same hardware for all the participants) - optional run, id: `hardware`. The classification is to be achieved as fast as possible in terms of data processing speed with the use of the visual information and any computation speed-up techniques. The code and the compilation instructions should be provided to the task organizers instead of the classification results. All submitted solutions will be tested on the same hardware: `[TBA]`.
-
-* Report generation (Experimental) - optional run, id: `report`. Automatically create a text-report for a medical doctor with the detection results. `[A list of requirements will be provided to the participants together with the test dataset].`
+* Report generation - id: `report`. Automatically create a text-report for a medical doctor with the detection results. `[A list of requirements will be provided to the participants together with the video dataset].`
 
 
 # Submission format
 
-Runs should be submitted in separated files with the following names, depending on the subtask:
+Submissions should be submitted in separated files with the following names, depending on the subtask:
 
-     gc19bio_GroupName_RunName_RunId_TrainingSamplesUsed.txt
+     gc19bio_GroupName_SubmissionName_SubmissionId_TrainingSamplesUsed.txt
 
 **GroupName:** the name of the participating group, maximum 12 symbols (example: `colonwizards`)
 
-**RunName:** the id of the run, maximum 9 symbols, one of the following ids: `detection`, `speed`, `hardware` or `report` (example: `detection`).
+**SubmissionName:** the id of the submission, maximum 9 symbols, one of the following ids: `detection`, `speed`, `hardware` or `report` (example: `detection`).
 
-**RunId:** the id of the run, maximum 15 symbols (example: `ver1`)
+**SubmissionId:** the id of the submission, maximum 15 symbols (example: `ver1`)
 
 **TrainingSamplesUsed:** the number of samples in all the classes used to train the classification algorithm. This value will be used to rank the reported performance of runs in case of equally good results showed by different teams. The lower value is better.
 
 
-**Examples:** me18med_colonwizards_detection_ver1_2000.txt
+**Examples:** gc19bio_colonwizards_detection_ver1_2000.txt
 
-For all required runs, these files should report the multi-class classification of each image together with a confidence value / interestingness level / rank and (for the efficient detection subtask only) image processing time, according to the following format:
+For all submissions regarding the detection, the files should report the multi-class classification of each image together with a confidence value / interestingness level / rank and (for the efficient detection subtask only) image processing time, according to the following format:
 
 **Detection subtask (comma-separated):**
 
