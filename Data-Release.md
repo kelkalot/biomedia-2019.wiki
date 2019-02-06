@@ -27,7 +27,6 @@ The following files are provided in the Development dataset:
 # Test Dataset (released)
 
 The Test set consist of 8740 images in 16 classes. Classes are the same as in the development dataset.
-The Test Dataset with Annotations consist of 8740 images in 16 classes:
 
 * blurry-nothing - 37 images
 * colon-clear - 1065 images
@@ -51,4 +50,6 @@ The following files are provided in the test dataset:
 * [Test dataset](https://link-to-data) archive contains raw images stored in one folder.
 * [Test dataset features](https://link-to-dat) archive contains the extracted visual feature descriptors for all the images from the test dataset.
 
+# Video Dataset (released)
+Information about the video dataset for the automatic reporting will be provided here!
 
