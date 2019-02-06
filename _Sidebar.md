@@ -1,7 +1,6 @@
 * [Task Details](Home)
   * [Task steps](Home#task-steps)
   * [Task schedule](Home#task-schedule)
-  * [Task organizers](Home#task-organizers)
 * [Dataset](Dataset)
   * [Dataset Description](Dataset#dataset-description)
   * [Dataset Details](Dataset#dataset-details)
