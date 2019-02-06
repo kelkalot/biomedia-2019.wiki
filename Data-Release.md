@@ -20,8 +20,8 @@ The Development set consist of 5293 images in 16 classes:
 
 The following files are provided in the Development dataset: 
 
-* [Development dataset](https://drive.google.com/drive/folders/1t-5l5INLqemwDBrEzYSWnaCBKbvmVDGy?usp=sharing) archive contains raw images stored in the separate folders named accordingly to the name of the class images belongs to.
-* [Development dataset features](https://drive.google.com/drive/folders/1t-5l5INLqemwDBrEzYSWnaCBKbvmVDGy?usp=sharing) archive contains the extracted visual feature descriptors for all the images from the Development Dataset.
+* [Development dataset](https://drive.google.com/open?id=1JEDLdTFEcTUiV3-EWxiNzKyAIPy0mAze) archive contains raw images stored in the separate folders named accordingly to the name of the class images belongs to.
+* [Development dataset features](https://drive.google.com/open?id=1KSKSrjGGNuNULCV6RlRnBfnuKA7qJ-6k) archive contains the extracted visual feature descriptors for all the images from the Development Dataset.
 
 
 # Test Dataset (released)
@@ -47,8 +47,9 @@ The Test set consist of 8740 images in 16 classes. Classes are the same as in th
 
 The following files are provided in the test dataset: 
 
-* [Test dataset](https://drive.google.com/drive/folders/1t-5l5INLqemwDBrEzYSWnaCBKbvmVDGy?usp=sharing) archive contains raw images stored in one folder.
-* [Test dataset features](https://drive.google.com/drive/folders/1t-5l5INLqemwDBrEzYSWnaCBKbvmVDGy?usp=sharing) archive contains the extracted visual feature descriptors for all the images from the test dataset.
+* [Test dataset](https://drive.google.com/open?id=1RbrnPLxX0tbDmIDOUHNaxlFKxNF1CPYr) archive contains raw images stored in one folder.
+* [Test dataset features](https://drive.google.com/open?id=1Wmv0uWnnYwe-d4lQRAzF7OD86BwCo0MO) archive contains the extracted visual feature descriptors for all the images from the test dataset.
 
 # Video Dataset (released)
 Information about the video dataset for the automatic reporting will be provided here!
+* [Video dataset](https://drive.google.com/open?id=1iLNmDdT3w03_6Gcdp41MYsPHhf-lZi_I) 
