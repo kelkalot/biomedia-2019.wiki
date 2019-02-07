@@ -1,4 +1,4 @@
-To submit please zip the submission files and send the zip archive via regular e-mail to the task organizer Pål Halvorsen (paalh at simula.no) and Michael Riegler (Michael at simula.no. 
+To submit please zip the submission files and send the zip archive via regular e-mail to the task organizer Pål Halvorsen (paalh at simula.no) and Michael Riegler (Michael at simula.no). 
 
 The subtasks are the following:
 
