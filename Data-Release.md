@@ -52,4 +52,4 @@ The following files are provided in the test dataset:
 
 # Video Dataset
 Information about the video dataset for the automatic reporting will be provided here!
-* [Video dataset](https://drive.google.com/open?id=1iLNmDdT3w03_6Gcdp41MYsPHhf-lZi_I) 
+* [Video dataset](https://www.dropbox.com/sh/1bkopp53k01fc1i/AAB5-gdjpGrPjFbbSGEmUgfsa?dl=0) 
