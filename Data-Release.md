@@ -23,6 +23,10 @@ The following files are provided in the *Development* dataset:
 * [Development dataset](https://drive.google.com/open?id=1JEDLdTFEcTUiV3-EWxiNzKyAIPy0mAze) archive contains raw images stored in the separate folders named accordingly to the name of the class images belongs to.
 * [Development dataset features](https://drive.google.com/open?id=1KSKSrjGGNuNULCV6RlRnBfnuKA7qJ-6k) archive contains the extracted visual feature descriptors for all the images from the Development Dataset.
 
+# Test Dataset 
+
+To be released later...
+
 # Video Dataset
 Information about the video dataset for the automatic reporting will be provided here!
 * [Video dataset](https://www.dropbox.com/sh/1bkopp53k01fc1i/AAB5-gdjpGrPjFbbSGEmUgfsa?dl=0) 
