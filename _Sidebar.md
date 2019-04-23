@@ -13,4 +13,3 @@
 * [Evaluation](Evaluation)
   * [Multi-class Classification Evaluation](Evaluation#multi-class-classification-evaluation)
   * [Automatic Reporting Evaluation](Evaluation#automatic-reporting-evaluation)
-* [Notes on the submission paper](notes-on-the-submission-paper)
