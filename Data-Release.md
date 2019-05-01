@@ -25,7 +25,10 @@ The following files are provided in the *Development* dataset:
 
 # Test Dataset 
 
-To be released later...
+The following files are provided in the *Test* dataset:
+
+* [Test dataset](https://drive.google.com/open?id=1RbrnPLxX0tbDmIDOUHNaxlFKxNF1CPYr) archive contains raw images.
+* [Test dataset features](https://drive.google.com/open?id=1Wmv0uWnnYwe-d4lQRAzF7OD86BwCo0MO) archive contains the extracted visual feature descriptors for all the images from the Test Dataset.
 
 # Video Dataset
 Information about the video dataset for the automatic reporting will be provided here!
