@@ -25,6 +25,8 @@ The following files are provided in the *Development* dataset:
 
 # Test Dataset (released)
 
+The Development set consist of 8740 images, each part of one of the 16 classes described in the development dataset. For the test dataset, we have decided to keep the class of each image a secret.
+
 The following files are provided in the *Test* dataset:
 
 * [Test dataset](https://drive.google.com/open?id=1RbrnPLxX0tbDmIDOUHNaxlFKxNF1CPYr) archive contains raw images.
