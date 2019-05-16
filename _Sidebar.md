@@ -9,7 +9,7 @@
   * [Test Dataset](Data-Release#test-dataset-released)
   * [Video Dataset](Data-Release#video-dataset)
 * [Submissions](Submissions)
-    * [Submission format](Run-Submission#submission-format)
+    * [Submission format](Submissions#submission-format)
 * [Evaluation](Evaluation)
   * [Multi-class Classification Evaluation](Evaluation#multi-class-classification-evaluation)
   * [Automatic Reporting Evaluation](Evaluation#automatic-reporting-evaluation)
