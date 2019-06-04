@@ -40,7 +40,7 @@ For all submissions regarding the detection, the files should report the multi-c
 ``imagename,[classification decision, one of class names from the following list: `blurry-nothing`, `colon-clear`, `dyed-lifted-polyps`, `dyed-resection-margins`, `esophagitis`, `instruments`, `normal-cecum`, `normal-pylorus`, `normal-z-line`, `out-of-patient`, `polyps`, `retroflex-rectum`, `retroflex-stomach`, `stool-inclusions`, `stool-plenty` or `ulcerative-colitis`],[confidence value / interestingness level / rank, floating point value],[image processing time in seconds, floating point value]``
 
 **Efficient detection (the same hardware for all the participants) subtask:**
-Your code.
+A Docker image containing your code. More details can be found [here](https://github.com/Stevenah/biomedia-2019-sample-submission)
 
 **Report generation (Experimental) subtask:**
 One report per video.
