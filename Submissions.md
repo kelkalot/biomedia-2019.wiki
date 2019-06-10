@@ -5,7 +5,7 @@ The subtasks are the following:
 * Detection subtask - id: `detection`. The classification has to be achieved using visual information. The goal is to maximize the algorithm's performance in terms of detection accuracy. The used amount of training data will also be taken into account.
 
 * Efficient detection - id: `speed`. The classification should be achieved as fast as possible in terms of data processing speed with the use of the visual information and any computation speed-up techniques. The goal is to find a balance between the algorithm's performance in terms of detection accuracy and the performance in terms of data processing speed, while keeping in mind that the problem area requires real-time processing and has lack of data.
-There are no constrains on hardware and software resources participants can use for this submission, but we kindly asking the participants to stay within the boundaries of conventional hardware widely available on the market (please avoid GPU-enabled mining farms and powerful supercomputers).
+There are no constraints on hardware and software resources participants can use for this submission, but we kindly ask the participants to stay within the boundaries of conventional hardware widely available on the market (please avoid GPU-enabled mining farms and powerful supercomputers).
 
 * Efficient detection (the same hardware for all the participants) - id: `hardware`. The classification is to be achieved as fast as possible in terms of data processing speed with the use of the visual information and any computation speed-up techniques. The code and the compilation instructions should be provided to the task organizers instead of the classification results. All submitted solutions will be tested on the same hardware: `[TBA]`.
 
@@ -52,7 +52,7 @@ If your algorithm does not provide any ranking for the classified instances, you
 
 **Processing Speed**
 
-In all the Efficient detection submissions the ``image processing time in seconds`` value refers to a time interval from the moment when image has been completely loaded into memory to the moment of the final decision about the image class made by the classification algorithm. In other words, full amount of time required to classify particular image minus time spent to image loading and classification results saving. This image processing time referrers to the classification of the images from the test dataset only, you do not need to include algorithm training time.
+In all the Efficient detection submissions the ``image processing time in seconds`` value refers to a time interval from the moment when image has been completely loaded into memory to the moment of the final decision about the image class made by the classification algorithm. In other words, the full amount of time required to classify a particular image minus time spent to image loading and classification results saving. This image processing time referrers to the classification of the images from the test dataset only, you do not need to include algorithm training time.
 
 #### Example for the detection subtask:
 
@@ -71,7 +71,7 @@ In all the Efficient detection submissions the ``image processing time in second
 ``... ``       
 
 #### Example for the efficient detection (the same hardware for all the participants) subtask:
-Your code.
+A Docker image in the format described in [this](https://github.com/Stevenah/biomedia-2019-sample-submission) repository.
 
 #### Example for the report generation (experimental) subtask:
 One report per video.
