@@ -2,76 +2,50 @@ To submit please zip the submission files and send the zip archive via regular e
 
 The subtasks are the following:
 
-* Detection subtask - id: `detection`. The classification has to be achieved using visual information. The goal is to maximize the algorithm's performance in terms of detection accuracy. The used amount of training data will also be taken into account.
+* Prediction of motility - id: `motility`. The predictions must be made using the dataset supplied with the task (visual features, videos, participant meta-data). The goal is to maximize the algorithm's performance in terms of prediction accuracy. The predictions should be made over three-fold cross-validation using the split supplied in the test dataset. For more information about cross-validation, you can read about it [here](https://en.wikipedia.org/wiki/Cross-validation_(statistics)).
 
-* Efficient detection - id: `speed`. The classification should be achieved as fast as possible in terms of data processing speed with the use of the visual information and any computation speed-up techniques. The goal is to find a balance between the algorithm's performance in terms of detection accuracy and the performance in terms of data processing speed, while keeping in mind that the problem area requires real-time processing and has lack of data.
-There are no constraints on hardware and software resources participants can use for this submission, but we kindly ask the participants to stay within the boundaries of conventional hardware widely available on the market (please avoid GPU-enabled mining farms and powerful supercomputers).
+* Prediction of morphology - id: `morphology`. The predictions must be made using the dataset supplied with the task (visual features, videos, participant meta-data). The goal is to maximize the algorithm's performance in terms of prediction accuracy. The predictions should be made over three-fold cross-validation using the split supplied in the test dataset. For more information about cross-validation, you can read about it [here](https://en.wikipedia.org/wiki/Cross-validation_(statistics)).
 
-* Efficient detection (the same hardware for all the participants) - id: `hardware`. The classification is to be achieved as fast as possible in terms of data processing speed with the use of the visual information and any computation speed-up techniques. The code and the compilation instructions should be provided to the task organizers instead of the classification results. All submitted solutions will be tested on the same hardware: `[TBA]`.
+* Unsupervised sperm tracking - id: `tracking`.
 
-* Report generation - id: `report`. Automatically create a text-report for a medical doctor with the detection results. `[A list of requirements will be provided to the participants together with the video dataset].`
-
+* Sperm tracking support tool - id: `tool`. 
 
 # Submission format
 
 Submissions should be submitted in separated files with the following names, depending on the subtask:
 
-     gc19bio_GroupName_SubmissionName_SubmissionId_TrainingSamplesUsed.txt
+     gc20bio_GroupName_SubmissionName_SubmissionId.csv
 
-**GroupName:** the name of the participating group, maximum 12 symbols (example: `colonwizards`)
+**GroupName:** the name of the participating group, maximum 12 symbols (example: `spermwizards`)
 
-**SubmissionName:** the id of the submission, maximum 9 symbols, one of the following ids: `detection`, `speed`, `hardware` or `report` (example: `detection`).
+**SubmissionName:** the id of the submission, maximum 9 symbols, one of the following ids: `motility`, `morphology`, `tracking` or `too` (example: `motility`).
 
 **SubmissionId:** the id of the submission, maximum 15 symbols (example: `ver1`)
 
-**TrainingSamplesUsed:** the number of samples in all the classes used to train the classification algorithm. This value will be used to rank the reported performance of runs in case of equally good results showed by different teams. The lower value is better.
+**Examples:** gc20bio_spermwizards_motility_ver1_2000.csv
 
+For all submissions regarding the prediction,
 
-**Examples:** gc19bio_colonwizards_detection_ver1_2000.txt
+**Motility subtask (semi-colon-separated):**
 
-For all submissions regarding the detection, the files should report the multi-class classification of each image together with a confidence value / interestingness level / rank and (for the efficient detection subtask only) image processing time, according to the following format:
+``video id;% progressive sperm; % non-progressive sperm; % immotile sperm``
 
-**Detection subtask (comma-separated):**
+**Morphology subtask (semi-colon-separated):**
 
-``imagename,[classification decision, one of class names from the following list: `blurry-nothing`, `colon-clear`, `dyed-lifted-polyps`, `dyed-resection-margins`, `esophagitis`, `instruments`, `normal-cecum`, `normal-pylorus`, `normal-z-line`, `out-of-patient`, `polyps`, `retroflex-rectum`, `retroflex-stomach`, `stool-inclusions`, `stool-plenty` or `ulcerative-colitis`],[confidence value / interestingness level / rank, floating point value]``
+``video id;% sperm with head defects; % sperm with midpiece defects; % sperm with tail defects``
 
-**Efficient detection subtask (comma-separated):**
+#### Example for the motility subtask:
 
-``imagename,[classification decision, one of class names from the following list: `blurry-nothing`, `colon-clear`, `dyed-lifted-polyps`, `dyed-resection-margins`, `esophagitis`, `instruments`, `normal-cecum`, `normal-pylorus`, `normal-z-line`, `out-of-patient`, `polyps`, `retroflex-rectum`, `retroflex-stomach`, `stool-inclusions`, `stool-plenty` or `ulcerative-colitis`],[confidence value / interestingness level / rank, floating point value],[image processing time in seconds, floating point value]``
+``1;0.9;0.09;0.01``
 
-**Efficient detection (the same hardware for all the participants) subtask:**
-A Docker image containing your code. More details can be found [here](https://github.com/Stevenah/biomedia-2019-sample-submission).
-
-**Report generation (Experimental) subtask:**
-One report per video.
-
-**Ranking**
-
-In all the submissions the ``confidence value / interestingness level / rank`` value refers to a rank orders, expressing an expectation that some classified instances are more likely to be positive / correctly classified than others. The rank value is expected to be a floating point value within [0.0;1.0] interval deciding for any pair of instances whether the first is more likely (>), equally likely (=), or less likely (<) to be positive / correctly classified than the second.
-If your algorithm does not provide any ranking for the classified instances, you must use ``1.0`` as the rank value.
-
-**Processing Speed**
-
-In all the Efficient detection submissions the ``image processing time in seconds`` value refers to a time interval from the moment when image has been completely loaded into memory to the moment of the final decision about the image class made by the classification algorithm. In other words, the full amount of time required to classify a particular image minus time spent to image loading and classification results saving. This image processing time referrers to the classification of the images from the test dataset only, you do not need to include algorithm training time.
-
-#### Example for the detection subtask:
-
-``0014d89e-5afa-4186-99f9-4400c8c58a18.jpg,polyp,0.831``
-
-``ae68bef5-8ca4-42fd-a275-d34ee4ea8c14_00000074.jpg,dyed-resection-margins,0.1234``
+``12;0.2;0.41;0.39``
 
 ``... ``       
 
-#### Example for the efficient detection subtask:
+#### Example for the efficient morphology subtask:
 
-``0014d89e-5afa-4186-99f9-4400c8c58a18.jpg,polyp,0.831,2.09``
+``12;0.87;0.23;0.64``
 
-``ae68bef5-8ca4-42fd-a275-d34ee4ea8c14_00000074.jpg,dyed-resection-margins,0.1234,0.529``
+``25;0.79;0.23;0.79``
 
-``... ``       
-
-#### Example for the efficient detection (the same hardware for all the participants) subtask:
-A Docker image in the format described in [this](https://github.com/Stevenah/biomedia-2019-sample-submission) repository.
-
-#### Example for the report generation (experimental) subtask:
-One report per video.
+``... ``
