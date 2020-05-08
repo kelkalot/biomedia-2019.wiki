@@ -18,7 +18,7 @@ Submissions should be submitted in separated files with the following names, dep
 
 **GroupName:** the name of the participating group, maximum 12 symbols (example: `spermwizards`)
 
-**SubmissionName:** the id of the submission, maximum 9 symbols, one of the following ids: `motility`, `morphology`, `tracking` or `too` (example: `motility`).
+**SubmissionName:** the id of the submission, maximum 9 symbols, one of the following ids: `motility`, `morphology`, `tracking` or `tool` (example: `motility`).
 
 **SubmissionId:** the id of the submission, maximum 15 symbols (example: `ver1`)
 
