@@ -49,3 +49,5 @@ For all submissions regarding the prediction,
 ``25;0.79;0.23;0.79``
 
 ``... ``
+
+You can find sample submissions under the `sample_submission` directory in the official GitHub repository.
