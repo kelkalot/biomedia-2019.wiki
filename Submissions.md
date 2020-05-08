@@ -22,7 +22,7 @@ Submissions should be submitted in separated files with the following names, dep
 
 **SubmissionId:** the id of the submission, maximum 15 symbols (example: `ver1`)
 
-**Examples:** gc20bio_spermwizards_motility_ver1_2000.csv
+**Examples:** `gc20bio_spermwizards_motility_ver1_2000.csv`
 
 For all submissions regarding the prediction,
 
