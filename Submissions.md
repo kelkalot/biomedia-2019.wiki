@@ -50,4 +50,4 @@ For all submissions regarding the prediction,
 
 ``... ``
 
-You can find sample submissions under the `sample_submission` directory in the official GitHub repository.
+You can find sample submissions under the `sample_submissions` directory in the official GitHub repository.
