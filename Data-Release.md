@@ -1,37 +1,24 @@
 # Development Dataset (released)
 
-The Development set consist of 5293 images in 16 classes:
-* blurry-nothing - 176 images
-* colon-clear - 267 images
-* dyed-lifted-polyps - 457 images
-* dyed-resection-margins - 416 images
-* esophagitis - 444 images
-* instruments - 36 images
-* normal-cecum - 416 images
-* normal-pylorus - 439 images
-* normal-z-line - 437 images
-* out-of-patient - 4 images
-* polyps - 613 images
-* retroflex-rectum - 237 images
-* retroflex-stomach - 398 images
-* stool-inclusions - 130 images
-* stool-plenty - 366 images
-* ulcerative-colitis - 457 images
+The development dataset contains 10,662 labeled images, 99,417 unlabeled images, 1,000 segmented polyp images, and 373 videos. Below is an overview of the 23 classes contained within the labeled part of the dataset.
+
+| ID | Label | ID | Label
+| --- | --- | --- | --- |
+| 0  | barretts | 12 |  oesophagitis-b-d
+| 1  | bbps-0-1 | 13 |  polyp
+| 2  | bbps-2-3 | 14 |  retroflex-rectum
+| 3  | dyed-lifted-polyps | 15 |  retroflex-stomach
+| 4  | dyed-resection-margins | 16 |  short-segment-barretts
+| 5  | hemorrhoids | 17 |  ulcerative-colitis-0-1
+| 6  | ileum | 18 |  ulcerative-colitis-1-2
+| 7  | impacted-stool | 19 |  ulcerative-colitis-2-3
+| 8  | normal-cecum | 20 |  ulcerative-colitis-grade-1
+| 9  | normal-pylorus | 21 |  ulcerative-colitis-grade-2
+| 10 | normal-z-line | 22 |  ulcerative-colitis-grade-3
+| 11 | oesophagitis-a |  |  |
 
 The following files are provided in the *Development* dataset: 
 
-* [Development dataset](https://drive.google.com/open?id=1JEDLdTFEcTUiV3-EWxiNzKyAIPy0mAze) archive contains raw images stored in the separate folders named accordingly to the name of the class images belongs to.
-* [Development dataset features](https://drive.google.com/open?id=1KSKSrjGGNuNULCV6RlRnBfnuKA7qJ-6k) archive contains the extracted visual feature descriptors for all the images from the Development Dataset.
+* [Development dataset](https://datasets.simula.no/hyper-kvasir/) archive contains raw images stored in the separate folders named accordingly to the name of the class images belongs to.
 
-# Test Dataset (released)
-
-The Test dataset consists of 8740 images, each part of one of the 16 classes described in the Development dataset. For the Test dataset, we have decided to keep the class of each image a secret.
-
-The following files are provided in the *Test* dataset:
-
-* [Test dataset](https://drive.google.com/open?id=1RbrnPLxX0tbDmIDOUHNaxlFKxNF1CPYr) archive contains raw images.
-* [Test dataset features](https://drive.google.com/open?id=1Wmv0uWnnYwe-d4lQRAzF7OD86BwCo0MO) archive contains the extracted visual feature descriptors for all the images from the Test Dataset.
-
-# Video Dataset
-Information about the video dataset for the automatic reporting will be provided here!
-* [Video dataset](https://www.dropbox.com/sh/1bkopp53k01fc1i/AAB5-gdjpGrPjFbbSGEmUgfsa?dl=0) 
+# Test Dataset (TBA)
